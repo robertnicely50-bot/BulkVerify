@@ -1,0 +1,21 @@
+{
+  "title": "BulkVerify: Lean 4 checks for Micro-Driven Bulk Transit",
+  "upload_type": "software",
+  "description": "Machine-checked Lean 4 formalization of the mathematical claims in <i>Micro-Driven Bulk Transit</i>, including 218 theorems and the combined proposition <code>MicroBulkTransit</code>. Lean certifies the encoded mathematics conditional on the stated definitions, postulates, constants, and physical identifications; it does not certify those inputs or the physical model itself.",
+  "creators": [
+    {
+      "name": "Nicely, Robert",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "apache-2.0",
+  "version": "0.1.0",
+  "keywords": [
+    "Lean 4",
+    "Mathlib",
+    "formal verification",
+    "quantum mechanics",
+    "bulk transit"
+  ],
+  "notes": "Pinned to Lean 4 v4.35.0 and Mathlib v4.35.0. Build with lake exe cache get, lake build, and python3 Scripts/audit.py."
+}

@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this formalization, please cite it as below."
+title: "BulkVerify: Lean 4 checks for Micro-Driven Bulk Transit"
+version: "0.1.0"
+date-released: "2026-12-20"
+license: Apache-2.0
+repository-code: "https://github.com/robertnicely50-bot/BulkVerify"
+authors:
+  - family-names: Nicely
+    given-names: Robert
+    affiliation: "Independent researcher"
+keywords:
+  - Lean 4
+  - Mathlib
+  - formal verification
+  - quantum mechanics
+  - bulk transit
+abstract: "Machine-checked Lean 4 formalization of the mathematical claims in Micro-Driven Bulk Transit, including 218 theorems and the combined proposition MicroBulkTransit. Lean certifies the encoded mathematics conditional on the stated definitions, postulates, constants, and physical identifications; it does not certify those inputs or the physical model itself."
